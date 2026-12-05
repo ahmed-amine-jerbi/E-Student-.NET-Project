@@ -73,24 +73,26 @@
             // 
             // GreetingText
             // 
-            GreetingText.AutoSize = true;
+            GreetingText.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             GreetingText.FlatStyle = FlatStyle.System;
             GreetingText.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            GreetingText.Location = new Point(386, 29);
+            GreetingText.Location = new Point(343, 29);
             GreetingText.Name = "GreetingText";
-            GreetingText.Size = new Size(108, 15);
+            GreetingText.Size = new Size(274, 15);
             GreetingText.TabIndex = 3;
             GreetingText.Text = "Bonjour, FullName";
+            GreetingText.TextAlign = ContentAlignment.TopRight;
             // 
             // FiliereText
             // 
-            FiliereText.AutoSize = true;
+            FiliereText.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             FiliereText.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            FiliereText.Location = new Point(386, 44);
+            FiliereText.Location = new Point(343, 44);
             FiliereText.Name = "FiliereText";
-            FiliereText.Size = new Size(41, 15);
+            FiliereText.Size = new Size(274, 15);
             FiliereText.TabIndex = 4;
             FiliereText.Text = "Filiere";
+            FiliereText.TextAlign = ContentAlignment.TopRight;
             // 
             // label3
             // 
@@ -102,6 +104,7 @@
             // 
             // SignoutBtn
             // 
+            SignoutBtn.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             SignoutBtn.BackColor = Color.Brown;
             SignoutBtn.ForeColor = Color.Snow;
             SignoutBtn.Location = new Point(553, 64);
