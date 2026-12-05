@@ -134,7 +134,7 @@ namespace EStudentPlatform
                         queryStr += " WHERE";
                         if (NameFilter != "")
                         {
-                            queryStr += $" (Nom LIKE '%{NameFilter}%' OR Prenom LIKE '%{NameFilter}%')";
+                            queryStr += " (Nom LIKE @Name OR Prenom LIKE @Name)";
                         }
                         if (RoleFilter != "Tous")
                         {
@@ -142,12 +142,18 @@ namespace EStudentPlatform
                             {
                                 queryStr += " AND";
                             }
-                            queryStr += $" Role = '{RoleFilter}'";
+                            queryStr += " Role = @Role";
                         }
                     }
 
-                    using (MySqlDataAdapter get_users_query = new MySqlDataAdapter(queryStr, SQL_SERVER))
+                    using (MySqlCommand filter_users_query = new MySqlCommand(queryStr, SQL_SERVER))
+                    using (MySqlDataAdapter get_users_query = new MySqlDataAdapter(filter_users_query))
                     {
+                        // Escape LIKE wildcards so a name containing % or _ matches literally.
+                        string EscapedName = NameFilter.Replace("\\", "\\\\").Replace("%", "\\%").Replace("_", "\\_");
+                        filter_users_query.Parameters.AddWithValue("@Name", "%" + EscapedName + "%");
+                        filter_users_query.Parameters.AddWithValue("@Role", RoleFilter);
+
                         DataTable usersTable = new DataTable();
                         get_users_query.Fill(usersTable);
                         dgvUsers.DataSource = usersTable;
