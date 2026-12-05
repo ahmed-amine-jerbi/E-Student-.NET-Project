@@ -14,6 +14,13 @@ What it does:
 
 Every query uses parameters, including the admin's search by name and role.
 
+![The admin loads every user, then filters by name and role](docs/images/e-student-dotnet-preview.webp)
+
+<p>
+  <img alt="The admin dashboard filtered to students whose name contains Ben, each row coloured by role." src="docs/images/admin-search.png" width="49%">
+  <img alt="A student's homework list with the teacher, title and deadline, past deadlines in red and upcoming ones in green." src="docs/images/student-homework.png" width="49%">
+</p>
+
 ## Run it
 
 You need Windows, the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) and a local
