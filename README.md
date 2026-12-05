@@ -16,6 +16,8 @@ Every query uses parameters, including the admin's search by name and role.
 
 ![The admin loads every user, then filters by name and role](docs/images/e-student-dotnet-preview.webp)
 
+https://github.com/user-attachments/assets/8ed4f2f4-e3bd-4de6-8169-bad8bb71be0b
+
 <p>
   <img alt="The admin dashboard filtered to students whose name contains Ben, each row coloured by role." src="docs/images/admin-search.png" width="49%">
   <img alt="A student's homework list with the teacher, title and deadline, past deadlines in red and upcoming ones in green." src="docs/images/student-homework.png" width="49%">
