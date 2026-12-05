@@ -92,8 +92,6 @@ namespace EStudentPlatform
 
                             string role = reader.GetString("Role");
 
-                            MessageBox.Show("Success.");
-
                             Session.UserId = reader.GetInt32("Id");
                             Session.GroupeId = reader.GetByte("GroupeId");
                             Session.FiliereId = reader.GetByte("FiliereId");
